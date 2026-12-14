@@ -153,6 +153,7 @@ const config: SiteConfig = {
   socialLinks: {
     github: 'https://github.com/ScottBouloutian',
     email: 'scott@bouloutian.com',
+    sms: '+12158379716', // Phone number in E.164 format, used for the sms: link
     linkedin: 'https://www.linkedin.com/in/scott-bouloutian',
     rss: true, // Set to true to include an RSS feed link in the footer
   },
