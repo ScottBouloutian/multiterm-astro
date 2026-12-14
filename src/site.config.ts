@@ -52,7 +52,7 @@ const config: SiteConfig = {
     mode: 'select',
     // The default theme identifier, used when themeMode is "select" or "light-dark-auto".
     // Make sure this is one of the themes listed in `themes` or "auto" for "light-dark-auto" mode.
-    default: 'ayu-dark',
+    default: 'github-light',
     // Shiki themes to bundle with the site.
     // https://expressive-code.com/guides/themes/#using-bundled-themes
     // These will be used to theme the entire site along with syntax highlighting.
@@ -153,6 +153,7 @@ const config: SiteConfig = {
   socialLinks: {
     github: 'https://github.com/ScottBouloutian',
     email: 'scott@bouloutian.com',
+    sms: '+12158379716', // Phone number in E.164 format, used for the sms: link
     linkedin: 'https://www.linkedin.com/in/scott-bouloutian',
     rss: true, // Set to true to include an RSS feed link in the footer
   },
