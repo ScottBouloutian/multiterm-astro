@@ -153,6 +153,16 @@ let generatedCss: string = cssLines.join('\n')
     <style is:inline set:html={generatedCss}></style>
     {themeMode === 'light-dark-auto' && <LightDarkAutoThemeLoader />}
     {themeMode === 'select' && <SelectThemeLoader />}
+    {
+      import.meta.env.PROD && siteConfig.cloudflareAnalyticsToken && (
+        <script
+          is:inline
+          defer
+          src="https://static.cloudflareinsights.com/beacon.min.js"
+          data-cf-beacon={JSON.stringify({ token: siteConfig.cloudflareAnalyticsToken })}
+        />
+      )
+    }
   </head>
   <body class="w-full h-full m-0 bg-background text-foreground">
     <div

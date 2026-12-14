@@ -179,5 +179,6 @@ export interface SiteConfig {
   socialLinks: SocialLinks
   navLinks: NavLink[]
   giscus: GiscusConfig | undefined,
+  cloudflareAnalyticsToken?: string
   characters: Record<string, string>
 }
