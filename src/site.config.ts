@@ -168,7 +168,7 @@ const config: SiteConfig = {
   // Find it in the Cloudflare dashboard under Web Analytics, in the JS snippet for your site.
   // The token is public (it appears in every page's HTML), so it is safe to commit.
   // The analytics script is only added to production builds. Set this to undefined to disable it.
-  cloudflareAnalyticsToken: undefined,
+  cloudflareAnalyticsToken: '6b0a2eab0c954a12988263711e8d9877',
   // These are characters available for the character chat feature.
   // To add your own character, add an image file to the top-level `/public` directory
   // Make sure to compress the image to a web-friendly size (<100kb)
